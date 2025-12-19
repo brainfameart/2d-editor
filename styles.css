@@ -1,0 +1,18 @@
+/* 2D Engine - Exported Editor Styles */
+/* See the HTML file for full embedded styles */
+/* This file is provided for customization purposes */
+
+:root {
+  --bg-primary: #0e1116;
+  --bg-secondary: #151a21;
+  --bg-tertiary: #1c222b;
+  --accent-primary: #4da3ff;
+  --accent-secondary: #7c5cff;
+  --text-primary: #ffffff;
+  --text-secondary: #8b949e;
+  --text-muted: #6b737d;
+  --border-color: #1f2630;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+}

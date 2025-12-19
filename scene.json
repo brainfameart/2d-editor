@@ -1,0 +1,69 @@
+[
+  {
+    "id": "root",
+    "name": "Scene",
+    "type": "group",
+    "visible": true,
+    "locked": false,
+    "children": [
+      {
+        "id": "rect-1",
+        "name": "Background",
+        "type": "rectangle",
+        "visible": true,
+        "locked": false,
+        "properties": {
+          "x": 200,
+          "y": 150,
+          "width": 400,
+          "height": 300,
+          "rotation": 0,
+          "opacity": 1,
+          "fill": "#1a2332",
+          "stroke": "#4da3ff",
+          "strokeWidth": 2,
+          "cornerRadius": 8
+        }
+      },
+      {
+        "id": "circle-1",
+        "name": "Player",
+        "type": "circle",
+        "visible": true,
+        "locked": false,
+        "properties": {
+          "x": 400,
+          "y": 300,
+          "width": 80,
+          "height": 80,
+          "rotation": 0,
+          "opacity": 1,
+          "fill": "#4da3ff",
+          "stroke": "#7c5cff",
+          "strokeWidth": 3,
+          "cornerRadius": 0
+        }
+      },
+      {
+        "id": "text-1",
+        "name": "Title",
+        "type": "text",
+        "visible": true,
+        "locked": false,
+        "properties": {
+          "x": 300,
+          "y": 100,
+          "width": 200,
+          "height": 40,
+          "rotation": 0,
+          "opacity": 1,
+          "fill": "#ffffff",
+          "stroke": "transparent",
+          "strokeWidth": 0,
+          "cornerRadius": 0,
+          "text": "2D Engine"
+        }
+      }
+    ]
+  }
+]
